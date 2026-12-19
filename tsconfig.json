@@ -1,5 +1,5 @@
 {
-    "extends": "@tsconfig/node22/tsconfig.json",
+    "extends": "@tsconfig/node24/tsconfig.json",
     "compilerOptions": {
         "rootDir": ".",
         "baseUrl": ".",
@@ -22,10 +22,5 @@
         "types": ["node", "express"]
     },
     "include": ["src/**/*", "*.ts"],
-    "exclude": ["node_modules", "dist"],
-    "ts-node": {
-        "transpileOnly": true,
-        "require": ["tsconfig-paths/register"],
-        "swc": true
-    }
+    "exclude": ["node_modules", "dist"]
 }

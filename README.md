@@ -1,10 +1,12 @@
 # express-starter
 
 [![TypeScript](https://badges.frapsoft.com/typescript/code/typescript.svg?v=101)](https://www.typescriptlang.org/)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/gonzaloplaza/nextjs-starter)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/gonzaloplaza/express-starter)
 [![MIT Licence](https://badges.frapsoft.com/os/mit/mit.svg?v=103)](https://opensource.org/licenses/mit-license.php)
 
 ## Getting Started
+
+Requirements: Node.js 24 LTS (see `.nvmrc`) and pnpm.
 
 First, run the development server:
 
@@ -16,7 +18,8 @@ pnpm dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the index response by modifying the file
-`src/adapters/handlers/indexHandler.ts`. The server auto-updates as you edit the file.
+`src/adapters/express/handlers/indexHandler.ts`. The server auto-reloads (via `tsx watch`) as you
+edit the file.
 
 ### Build Docker image for production
 
