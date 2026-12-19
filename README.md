@@ -6,6 +6,8 @@
 
 ## Getting Started
 
+Requirements: Node.js 24 LTS (see `.nvmrc`) and pnpm.
+
 First, run the development server:
 
 ```bash
@@ -16,7 +18,8 @@ pnpm dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the index response by modifying the file
-`src/adapters/handlers/indexHandler.ts`. The server auto-updates as you edit the file.
+`src/adapters/express/handlers/indexHandler.ts`. The server auto-reloads (via `tsx watch`) as you
+edit the file.
 
 ### Build Docker image for production
 
