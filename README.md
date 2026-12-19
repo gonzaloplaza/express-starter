@@ -1,7 +1,7 @@
 # express-starter
 
 [![TypeScript](https://badges.frapsoft.com/typescript/code/typescript.svg?v=101)](https://www.typescriptlang.org/)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/gonzaloplaza/nextjs-starter)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/gonzaloplaza/express-starter)
 [![MIT Licence](https://badges.frapsoft.com/os/mit/mit.svg?v=103)](https://opensource.org/licenses/mit-license.php)
 
 ## Getting Started

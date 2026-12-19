@@ -10,11 +10,13 @@
     "engines": {
         "node": ">=24.0.0"
     },
+    "packageManager": "pnpm@12.29.0",
     "private": true,
-    "main": "index.js",
+    "main": "dist/src/index.js",
     "scripts": {
         "build": "rimraf ./dist && tsc -p . && tsc-alias",
         "dev": "NODE_ENV=development tsx watch --clear-screen=false ./src/index.ts",
+        "start": "node dist/src/index.js",
         "lint": "eslint --cache --fix '**/*.ts'",
         "format": "prettier --config .prettierrc.json './src/**/*.{js,json,ts,md}' --write --log-level error",
         "prepare": "husky",
